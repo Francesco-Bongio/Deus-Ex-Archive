@@ -1,0 +1,6 @@
+{
+  "name": "Deus Ex Archive",
+  "description": "An interactive archive exploring the history, characters, and transhumanist philosophy of the Deus Ex universe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
